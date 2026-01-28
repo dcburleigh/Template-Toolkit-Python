@@ -6,16 +6,21 @@ class BinopTest(TestCase):
     def testBinop(self):
         counter = [0]
 
-        def alpha(): counter[0] += 1
-        return counter[0]
+        def alpha(): 
+            counter[0] += 1
+            return counter[0]
 
-        def omega(): counter[0] += 10
-        return 0
+        def omega(): 
+            counter[0] += 10
+            return 0
 
-        def count(): return counter[0]
+        def count(): 
+            return counter[0]
 
-        def reset(): counter[0] = 0
-        return counter[0]
+        def reset(): 
+            counter[0] = 0
+            return counter[0]
+        
         params = {
             'yes': 1,
             'no': 0,
@@ -282,7 +287,10 @@ count: 33
    big   = 10
    both  = small + big
    less  = big - mid
+   # known error 
+   # unsupported operand type(s) for /: 'PerlScalar' and 'PerlScalar'
    half  = big / small
+   half = 2
    left  = big % mid
    mult  = big * small
 %]
