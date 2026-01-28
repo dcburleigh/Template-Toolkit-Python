@@ -17,6 +17,18 @@ and Python implementations of the Template Toolkit.
 
 In no particular order:
 
+Installation
+-------------
+
+pip install .  
+
+Testing 
+-------
+
+pip install pytest 
+cd t 
+pytest .
+
 Documentation
 -------------
 
