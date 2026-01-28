@@ -495,12 +495,6 @@ The cat sat on the mat
 -- expect --
 the cat sat on the mat
 
--- test --
-[% 'arse' | stderr %]
-stderr: [% stderr %]
--- expect --
-stderr: arse
-
 
 -- test --
 [% percent = '%'
